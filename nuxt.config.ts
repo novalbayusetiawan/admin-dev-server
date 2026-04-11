@@ -27,5 +27,12 @@ export default defineNuxtConfig({
         braceStyle: '1tbs'
       }
     }
+  },
+
+  nitro: {
+    preset: 'cloudflare_pages',
+    experimental: {
+      database: true // Useful for some environments, but we'll use D1 directly
+    }
   }
 })
